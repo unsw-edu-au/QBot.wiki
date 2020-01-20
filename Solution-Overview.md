@@ -1,5 +1,5 @@
 # Solution Overview
-![overview](Documentation/images/overview.png)
+![overview](master/images/overview.png?raw=true)
 
 The QBot solution has the following main components:
 * **Bot Registration**: The Azure Bot surfaced in a Teams channel
