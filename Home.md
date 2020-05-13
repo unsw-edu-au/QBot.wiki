@@ -7,10 +7,3 @@ Otherwise, QBot will record the question as "unanswered", whilst @tagging a tuto
 
 Once "accepted", QBot takes the answer and trains the QnA Maker knowledge base for future reference. This aims to progressively build a knowledge database of high quality successfully answered questions.
 
-
-* [Solution overview](Solution-Overview)
-  * [Known limitations](Known-limitations.md)
-* Deploying the app
-  * [Deployment guide](armtemplate-deployment-guide.md)
-  * [Troubleshooting](Troubleshooting.md)
-* [Extending QBot](Taking-it-further.md)
