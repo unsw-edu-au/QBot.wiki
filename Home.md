@@ -11,6 +11,6 @@ Once "accepted", QBot takes the answer and trains the QnA Maker knowledge base f
 * [Solution overview](Solution-Overview)
   * [Known limitations](Known-limitations.md)
 * Deploying the app
-  * [Deployment guide](deployment-guide.md)
+  * [Deployment guide](armtemplate-deployment-guide.md)
   * [Troubleshooting](Troubleshooting.md)
 * [Extending QBot](Taking-it-further.md)
